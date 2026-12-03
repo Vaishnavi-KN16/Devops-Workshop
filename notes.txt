@@ -5,13 +5,14 @@ git commands
 git config  user.name
 git config user.email
 if it doesnt appear use global
-<<<<<<< HEAD
 git log 
 git log --oneline ( to know all the logs in one line )
-=======
 git add . 
 to remove a directory from adding 
 rm -rf directory name 
 for files use 
 rm filename
->>>>>>> ba17d4e43978a8c6aefe5dedd6fbaf6a2c3a9813
+git branch (all commands )
+git reset ( to undo the commits )
+soft commit ( commit will go , stage is same )
+hard commit ( commit and stage both will go ) 
