@@ -1,0 +1,7 @@
+what  is CI/CD pipeline ?
+what is docker ?
+code spaces ( every body has the same version here  ) why and how ? 
+git commands 
+git config  user.name
+git config user.email
+if it doesnt appear use global
