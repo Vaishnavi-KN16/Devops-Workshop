@@ -5,3 +5,8 @@ git commands
 git config  user.name
 git config user.email
 if it doesnt appear use global
+git add . 
+to remove a directory from adding 
+rm -rf directory name 
+for files use 
+rm filename
