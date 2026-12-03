@@ -5,3 +5,5 @@ git commands
 git config  user.name
 git config user.email
 if it doesnt appear use global
+git log 
+git log --oneline ( to know all the logs in one line )
