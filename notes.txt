@@ -10,3 +10,5 @@ to remove a directory from adding
 rm -rf directory name 
 for files use 
 rm filename
+git push -u origin branch name ( to push from the branch first time )
+what is setting upstream ? 
